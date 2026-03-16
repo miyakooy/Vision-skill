@@ -1,0 +1,22 @@
+{
+  "name": "vision-skills",
+  "version": "1.0.0",
+  "description": "TensorLab AI skills for OpenClaw - multimedia generation and processing",
+  "main": "SKILL.md",
+  "scripts": {
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "keywords": [
+    "openclaw",
+    "tensorlab",
+    "ai",
+    "image-generation",
+    "video-generation",
+    "image-editing"
+  ],
+  "author": "OpenClaw",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
